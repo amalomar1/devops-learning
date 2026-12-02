@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visit Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <main class="tracker-container">
+
+        <section class="welcome-banner">
+            <h1>Visit Tracker</h1>
+            <p>Welcome to my application!</p>
+            <span class="status">Application running</span>
+        </section>
+
+        <section class="counter-section">
+            <p class="counter-label">VISIT COUNT</p>
+
+            <h2 class="counter-number">{{ count }}</h2>
+
+            <p class="counter-description">
+                This page has been visited {{ count }} times
+            </p>
+
+            <a href="/" class="counter-button">
+                Return to Homepage
+            </a>
+        </section>
+
+    </main>
+
+</body>
+</html>

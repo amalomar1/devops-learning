@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <header class="header">
+            <div class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <h1>Application Dashboard</h1>
+            <p>Welcome! Explore and manage your application below.</p>
+        </section>
+
+        <section class="status-card">
+            <div class="status-icon">✓</div>
+
+            <div class="status-information">
+                <h2>Application Status</h2>
+                <p>Your application is running successfully.</p>
+            </div>
+
+            <span class="status-badge">Running</span>
+        </section>
+
+        <section class="dashboard-cards">
+
+            <div class="dashboard-card">
+                <div class="card-icon">▣</div>
+                <h2>Container Information</h2>
+                <p>Your application is running inside a Docker container.</p>
+                <span class="card-label">Docker Environment</span>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-icon">▤</div>
+                <h2>Visit Statistics</h2>
+                <p>View how many times your application has been visited.</p>
+
+                <a href="/count" class="card-button">
+                    View Visit Count →
+                </a>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <p>Application Dashboard | Powered by Docker</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
